@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Todo List</h1>
+
+      <form id="add-form" class="add-form">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Add a new task..."
+          aria-label="New task"
+        />
+        <button type="submit">Add</button>
+      </form>
+
+      <input
+        type="text"
+        id="filter-input"
+        class="filter-input"
+        placeholder="Filter tasks..."
+        aria-label="Filter tasks"
+      />
+
+      <p id="counter" class="counter">Total: 0 tasks</p>
+
+      <ul id="task-list" class="task-list"></ul>
+    </main>
+  </body>
+</html>
